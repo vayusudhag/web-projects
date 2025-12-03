@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Verdana, sans-serif;
+}
+
+body {
+  background: url(./images/bats.gif) repeat center center fixed;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  color: black;
+  font-weight: bold;
+}
+a {
+  text-decoration: none;
+}
+p {
+  color: black;
+  font-weight: 500;
+}
+
+/* .wrapper */
+.wrapper {
+  min-height: 80vh;
+  max-width: 80%;
+  display: flex;
+  flex-direction: column;
+  margin: auto;
+  border: 10px solid black;
+  border-top: 5px solid black;
+  background-color: white;
+  box-shadow: 0 0 25px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* header */
+header {
+  display: flex;
+  align-items: center;
+  background: linear-gradient(to right, white, orange, black);
+  padding: 10px;
+}
+header img {
+  margin-right: 20px;
+}
+
+/* nav */
+nav {
+  background-color: black;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+nav li {
+  margin-right: 15px;
+  padding: 10px;
+}
+nav li:hover {
+  background-color: gray;
+}
+nav a {
+  color: white;
+  font-weight: bold;
+}
+
+nav ul li {
+  position: relative;
+}
+.navbar a.active {
+  color: orange;
+}
+
+.dropdown ul {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: black;
+  padding: 10px 5px;
+}
+
+nav li:hover .dropdown ul {
+  display: block;
+}
+
+/* main section */
+.container {
+  display: grid;
+  grid-template-columns: 0.5fr 5fr;
+}
+
+/* side section */
+.categories {
+  margin: 40px 20px;
+  list-style: none;
+}
+.categories li {
+  margin-bottom: 10px;
+  padding: 3px;
+  border: 2px solid black;
+  background-color: orange;
+}
+.categories a {
+  color: black;
+  font-weight: bold;
+}
+.categories a:hover {
+  color: green;
+}
+
+/* content section */
+.content {
+  margin-left: 20px;
+}
+.welcome {
+  font-size: 2em;
+  line-height: 1;
+}
+
+.special,
+.special h3 {
+  margin-top: 10px;
+}
+.cat-btn {
+  color: orange;
+  text-decoration: underline;
+  font-weight: bold;
+  display: block;
+}
+.cat-btn:hover {
+  margin: 0;
+  color: green;
+}
+
+/* footer */
+footer {
+  text-align: center;
+  padding: 10px;
+  background: linear-gradient(to right, black, orange, white);
+  color: white;
+  border-top: 2px solid black;
+}
+
+/* cat html */
+.cat-content {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+}
+.cat-product {
+  display: flex;
+  flex-direction: row;
+  align-items: top;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.cats-product-list {
+  background-color: wheat;
+  padding: 20px;
+  margin: 0;
+}
+h5 {
+  font-weight: bold;
+  line-height: 1.2;
+  color: black;
+}
+
+.cats-product-list img {
+  width: 80px;
+  height: 80px;
+  margin: 10px 10px 1px 10px;
+}
+.cats-product-list a {
+  text-decoration: underline;
+  margin-left: 10px;
+  margin-bottom: 5px;
+  line-height: 0.5;
+  display: block;
+  color: black;
+}
+.cats-product-list a:hover {
+  color: green;
+}
+
+/* product list */
+
+/* table */
+.content-products h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+table {
+  width: 80%;
+  margin: 0 auto 10px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  text-align: left;
+}
+
+th {
+  font-size: 1.1em;
+}
+
+th:last-child {
+  text-align: right;
+}
+tr td:last-child {
+  background-color: #f5d7a5;
+  font-weight: bold;
+  text-align: right;
+  padding-right: 3px;
+  width: 12%;
+}
+
+td a {
+  text-decoration: underline;
+  color: black;
+  font-weight: bold;
+}

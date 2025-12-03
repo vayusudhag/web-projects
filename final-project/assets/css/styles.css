@@ -1,0 +1,184 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: url("../../assets/images/aum-background.jpg") no-repeat center
+    fixed;
+  background-size: cover;
+  line-height: 1.2;
+}
+
+.container {
+  width: 160%;
+  max-width: 1225px;
+  margin: 0 auto 20px;
+  border: 2px solid black;
+}
+.home-page .container {
+  height: 880px;
+  position: relative;
+}
+/* top section */
+.header {
+  display: flex;
+  height: 180px;
+ background: linear-gradient(
+    to right,
+    rgb(249, 240, 240) 0%,
+    rgb(238, 137, 59) 35%,
+    #f5451d 75%,
+    #fd5f08 100%
+  );
+}
+
+/* logo area */
+.logo-box {
+  width: 200px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  border-right: 2px solid black;
+  border-bottom: 2px solid black;
+}
+
+.logo-box img {
+  width: 120px;
+  height: 120px;
+}
+
+/* heading + nav area */
+.right-box {
+  position: relative;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+}
+
+/* page title */
+.right-box h1 {
+  margin: 40px 0 20px 120px;
+  font-size: 42px;
+}
+
+/* navigation */
+
+.navbar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px 0;
+  background: black;
+  color: #fff;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 24px;
+  margin: 0;
+  padding: 8px 0;
+}
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 400;
+  padding: 18px 10px;
+}
+.nav-links a:hover {
+  background: rgb(165, 162, 162);
+  color: black;
+  transition: all 0.2s ease-in-out;
+}
+
+.nav-links a.active {
+  color: #f04e2a;
+}
+
+/* main content */
+
+.content {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  background: #d3d3d3;
+  padding: 20px 0px;
+  margin-top: 10px;
+}
+
+.left,
+.right {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.left div,
+.right div {
+  flex: 1;
+  border-top: 2px solid rgb(169, 165, 165);
+  padding: 10px 20px;
+}
+.content h2 {
+  margin: 4px 0;
+  margin: 4px 0 6px 0;
+}
+
+.left div:nth-child(even) {
+  margin-bottom: 20px;
+}
+
+.container {
+  background: #d3d3d3;
+}
+
+/* vertical line in middle */
+.content::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 50%;
+  width: 2px;
+  background: #e9a69b;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+
+.home-page .content::before {
+  bottom: 58px;
+}
+.content .remove-space {
+  padding-top: 3.5px;
+}
+.content.lremove-space {
+  margin-bottom: 8px;
+}
+/* footer */
+footer {
+  display: flex;
+  justify-content: space-between;
+  background: #fd5f08;
+  padding: 10px 10px 10px 20px;
+  border-top: 2px solid black;
+}
+
+.footer-right img {
+  width: 35px;
+  margin-left: 10px;
+}
+
+/* p {
+  font-size: 20px;
+} */

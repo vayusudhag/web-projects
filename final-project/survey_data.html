@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Data</title>
+
+    <style>
+      body {
+        width: 500px;
+        margin: 40px auto;
+        padding: 0 30px;
+        border: 2px solid blue;
+        font-family: Arial, sans-serif;
+      }
+
+      h1 {
+        margin-top: 20px;
+        text-align: center;
+      }
+
+      dt {
+        background: #f0efef;
+        font-weight: bold;
+        margin-top: 10px;
+        padding: 5px 10px;
+      }
+
+      dd {
+        padding: 5px 10px;
+        margin-left: 0;
+        margin-bottom: 10px;
+      }
+    </style>
+
+    <script>
+      // Decode URL-encoded text
+      function decode(text) {
+        if (text == "") return;
+        text = text.replace(/\+/g, " ");
+        text = text.replace(/%[a-fA-F0-9]{2}/g, function (match) {
+          return String.fromCharCode("0x" + match.substr(1, 2));
+        });
+        return text;
+      }
+
+      // Display submitted form data
+      function display_data() {
+        const query = location.search.replace("?", "");
+        if (!query) return;
+
+        const fields = query.split("&");
+
+        if (fields.length === 0) {
+          document.write("<p>No data was submitted.</p>");
+          return;
+        }
+
+        document.write("<dl>");
+
+        fields.forEach((field) => {
+          const [rawKey, rawValue] = field.split("=");
+          if (rawValue == "") return;
+          const key = decode(rawKey);
+          const value = decode(rawValue);
+          document.write(`<dt>${key}</dt>`);
+          document.write(`<dd>${value}</dd>`);
+        });
+
+        document.write("</dl>");
+      }
+    </script>
+  </head>
+
+  <body>
+    <h1>Survey Data</h1>
+
+    <script>
+      display_data();
+    </script>
+  </body>
+</html>

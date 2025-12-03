@@ -1,0 +1,85 @@
+/* gpa section */
+
+.gpa-section {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+  background: #d3d3d3;
+}
+.gpa-content {
+  background: #d3d3d3;
+  text-align: center;
+  padding: 20px 0;
+  border-top: 2px solid rgb(169, 165, 165);
+  border-bottom: 2px solid rgb(169, 165, 165);
+  border-left: 2px solid #e9a69b;
+  border-right: 2px solid #e9a69b;
+  width: 90%;
+  margin: 20px auto;
+}
+
+.gpa-grid {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  max-width: 800px;
+  width: 100%;
+  margin-top: 20px;
+  background-color: #d3d3d3;
+}
+
+.gpa-grid .row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 20px;
+  align-items: center;
+  margin-left: 100px;
+}
+.gpa-grid .row-header {
+  margin-left: -40px;
+  gap: 0;
+}
+.gpa-grid .grade-header {
+  margin-left: -50px;
+}
+.gpa-grid input {
+  width: 80px;
+  height: 25px;
+  border: 1px solid rgb(169, 165, 165);
+  border-radius: 2px;
+}
+input:focus {
+  border: 2px solid rgb(31, 175, 231);
+  outline: none;
+}
+label {
+  font-size: 18px;
+}
+#result {
+  background: #aeabab;
+  border: 1px solid black;
+  border-radius: 0;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+.gpa-page .button-group {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+  margin: 20px 48px 0 300px;
+  
+}
+.gpa-page button {
+  padding: 10px 30px;
+  border-radius: 2px;
+  margin: 10px;
+  cursor: pointer;
+  border: none;
+  font-size: 18px;
+  color:black;
+  font-weight: semibold ;
+
+  background-color: rgb(245, 240, 240);
+}

@@ -1,0 +1,55 @@
+/* description table */
+.description-page .content h2 {
+  margin-bottom: 6px;
+}
+.description-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: white;
+  margin-bottom: 20px;
+}
+
+.description-table th,
+.description-table td {
+  border: 1px solid black;
+  padding: 8px 12px;
+  text-align: center;
+}
+
+.description-table th {
+  background-color: #696969;
+  color: black;
+  font-weight: normal;
+}
+
+.description-table tr {
+  background-color: #bbb;
+}
+
+.description-table tr:first-child th {
+  text-align: center;
+}
+
+.description-table td {
+  vertical-align: top;
+  word-wrap: break-word;
+}
+
+/* unordered list */
+.points-of-pride ul {
+  margin-left: 12px;
+}
+
+.points-of-pride ul li {
+  margin: 6px 0 16px 0;
+}
+
+.note {
+  font-style: italic;
+}
+
+.description-page .last-child {
+  margin-bottom: 0;
+  padding: 0;
+}

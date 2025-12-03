@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Computer Science Department</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="stylesheet" href="./assets/css/ta.css" />
+  </head>
+  <body class="ta-page">
+    <div class="container">
+      <!-- header -->
+      <header class="header">
+        <div class="logo-box">
+          <img src="./assets/images/aum-logo.png" alt="AUM Logo" />
+        </div>
+
+        <div class="right-box">
+          <h1>Computer Science Department</h1>
+          <nav class="navbar">
+            <ul class="nav-links">
+              <li><a href="Home.html">Home</a></li>
+              <li>
+                <a href="Description.html">Program Description</a>
+              </li>
+              <li><a class="active" href="TA.html">TA Application</a></li>
+              <li><a href="GPA.html">GPA Calculator</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- content -->
+      <section class="ta-section">
+        <div class="ta-form">
+          <h1>Teaching Assistant Application Form</h1>
+          <h3>Application information</h3>
+          <form
+            action="survey_data.html"
+            method="GET"
+            onsubmit="return submitTA()"
+          >
+            <div class="form-group">
+              <label for="FirstName">First Name:</label>
+              <input type="text" id="FirstName" name="FirstName" required />
+            </div>
+
+            <div class="form-group">
+              <label for="LastName">Last Name:</label>
+              <input type="text" id="LastName" name="LastName" required />
+            </div>
+
+            <div class="form-group">
+              <label for="StudentId">Student ID:</label>
+              <input
+                type="text"
+                id="StudentId"
+                name="StudentId"
+                required
+                style="margin-left: 10px"/>
+            </div>
+
+            <div class="form-group">
+              <label>Gender:</label>
+              <div class="gender-boxes">
+                <label class="gender-option">
+                  M
+                  <input type="radio" name="Gender" value="Male" />
+
+                  <span class="box"></span>
+                </label>
+
+                <label class="gender-option">
+                  F
+                  <input type="radio" name="Gender" value="Female" />
+
+                  <span class="box"></span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="gpa">GPA:</label>
+              <input
+                type="number"
+                step="0.01"
+                min="0"
+                max="4"
+                id="gpa"
+                name="Gpa"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="Comments">Comments:</label>
+              <textarea id="Comments" name="Comments" rows="5"></textarea>
+            </div>
+            <div>
+              <h3>Thank you for completing the application!</h3>
+            </div>
+            <div class="button-group">
+              <button type="submit">Submit</button>
+              <button type="reset">Reset</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer>
+        <div class="footer-left">
+          <p>
+            7400 East Drive<br />
+            Montgomery, AL 36117
+          </p>
+          <p>Local: 334-244-3000</p>
+          <p>Toll-Free: 800-227-2649</p>
+        </div>
+
+        <div class="footer-center">©️ 2025 Gopireddy Vayusudhareddy</div>
+
+        <div class="footer-right">
+          <img src="./assets/images/twitter-logo.jpeg" alt="Twitter logo" />
+          <img src="./assets/images/pinterest-logo.png" alt="Pinterest logo" />
+          <img src="./assets/images/facebook-logo.png" alt="Facebook logo" />
+        </div>
+      </footer>
+    </div>
+    <script>
+      function submitTA() {
+        const genderSelected = document.querySelector(
+          'input[name="Gender"]:checked'
+        );
+        if (!genderSelected) {
+          alert("Please select a gender.");
+          return false;
+        }
+        return true;
+      }
+    </script>
+  </body>
+</html>

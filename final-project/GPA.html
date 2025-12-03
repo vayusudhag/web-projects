@@ -1,0 +1,110 @@
+<!-- GPA.html -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AUM CS Department</title>
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="stylesheet" href="./assets/css/gpa.css" />
+  </head>
+  <body class="gpa-page">
+    <div class="container">
+      <!-- header -->
+      <header class="header">
+        <div class="logo-box">
+          <img src="./assets/images/aum-logo.png" alt="AUM Logo" />
+        </div>
+
+        <div class="right-box">
+          <h1>Computer Science Department</h1>
+          <nav class="navbar">
+            <ul class="nav-links">
+              <li><a href="Home.html">Home</a></li>
+              <li><a href="Description.html">Program Description</a></li>
+              <li><a href="TA.html">TA Application</a></li>
+              <li><a class="active" href="GPA.html">GPA Calculator</a></li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+      <section class="gpa-section">
+        <div class="gpa-content">
+          <h1>Find your GPA!</h1><br>
+          <p>
+            Enter the number of credit hours for each course, and the letter
+            grade for each of them. At least 2 courses should be entered.
+          </p>
+          <div class="gpa-grid">
+            <div class="row row-header">
+              <span></span>
+              <h2>Credit Hours</h2>
+              <h2 class="grade-header">Grade</h2>
+            </div>
+
+            <div class="row">
+              <label>Course 1:</label>
+              <input id="c1" />
+              <input id="g1" />
+            </div>
+
+            <div class="row">
+              <label>Course 2:</label>
+              <input id="c2" />
+              <input id="g2" />
+            </div>
+
+            <div class="row">
+              <label>Course 3:</label>
+              <input id="c3" />
+              <input id="g3" />
+            </div>
+
+            <div class="row">
+              <label>Course 4:</label>
+              <input id="c4" />
+              <input id="g4" />
+            </div>
+
+            <div class="row">
+              <label>Course 5:</label>
+              <input id="c5" />
+              <input id="g5" />
+            </div>
+
+            <div class="row result-row">
+              <label>Avg GPA:</label>
+              <input id="result" readonly />
+            </div>
+          </div>
+
+          <div class="button-group">
+            <span></span>
+            <button onclick="calculateGPA()">Submit</button>
+            <button onclick="resetAll()">Reset</button>
+          </div>
+        </div>
+      </section>
+      <!-- footer -->
+      <footer>
+        <div class="footer-left">
+          <p>
+            7400 East Drive<br />
+            Montgomery, AL 36117
+          </p>
+          <p>Local: 334-244-3000</p>
+          <p>Toll-Free: 800-227-2649</p>
+        </div>
+
+        <div class="footer-center">© 2025 Gopireddy Vayusudhareddy</div>
+
+        <div class="footer-right">
+          <img src="./assets/images/twitter-logo.jpeg" alt="Twitter logo" />
+          <img src="./assets/images/pinterest-logo.png" alt="Pinterest logo" />
+          <img src="./assets/images/facebook-logo.png" alt="Facebook logo" />
+        </div>
+      </footer>
+    </div>
+    <script src="./assets/js/GPA.js"></script>
+  </body>
+</html>
